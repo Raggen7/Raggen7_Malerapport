@@ -1,4 +1,4 @@
-# Raggen7 Målerapport
+# Raggen7 Målerapport (Measurement Report)
 
 **[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Malerapport/releases/latest)** · v3.13.1
 
