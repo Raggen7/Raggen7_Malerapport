@@ -1,10 +1,10 @@
 # Raggen7 Målerapport (Measurement Report)
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Malerapport/releases/latest)** · v3.13.3
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Malerapport/releases/latest)** · v3.14.0
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/malerapport.mp4)
 
-[![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/malerapport_manual.html)
+[![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/android2pc_manual.html)
 
 ![Raggen7 Målerapport, screenshot 1](bilder/rutenett.webp)
 
